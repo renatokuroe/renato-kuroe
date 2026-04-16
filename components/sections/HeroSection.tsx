@@ -76,7 +76,7 @@ export function HeroSection() {
 
                         <MotionReveal delay={0.04} y={34}>
                             <h1 className="max-w-[10ch] text-4xl font-medium tracking-[-0.07em] text-white [text-wrap:balance] sm:text-6xl sm:leading-[0.98] md:text-[4.5rem] md:leading-[0.94] lg:text-[5.5rem] lg:leading-[0.93] xl:text-[6.25rem]">
-                                I build mobile systems for products that people actually use.
+                                I build mobile systems used in real products, with real users and real constraints.
                             </h1>
                         </MotionReveal>
 
@@ -87,13 +87,13 @@ export function HeroSection() {
                         >
                             <MotionStaggerItem>
                                 <p className="text-pretty text-base leading-7 text-white/58 sm:text-[1.0625rem] sm:leading-8">
-                                    From streaming to enterprise apps,
+                                    Streaming platforms, enterprise apps, and systems in production.
                                 </p>
                             </MotionStaggerItem>
                             <MotionStaggerItem>
                                 <p className="text-pretty text-base leading-7 text-white/72 sm:text-[1.0625rem] sm:leading-8">
-                                    I care about reliability, performance, and making systems easier
-                                    to evolve.
+                                    I focus on reliability, performance, and architecture that teams
+                                    can evolve over time.
                                 </p>
                             </MotionStaggerItem>
                             <MotionStaggerItem>

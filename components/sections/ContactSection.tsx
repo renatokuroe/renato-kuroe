@@ -54,14 +54,14 @@ export function ContactSection() {
               >
                 LinkedIn
               </Link>
-              <Link
+              {/* <Link
                 className="transition-colors duration-300 hover:text-white"
                 href={SITE_CONFIG.social.github}
                 target="_blank"
                 rel="noreferrer"
               >
                 GitHub
-              </Link>
+              </Link> */}
             </div>
           </MotionStaggerItem>
         </MotionStagger>

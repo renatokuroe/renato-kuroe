@@ -4,27 +4,33 @@ import { MotionStagger, MotionStaggerItem } from "@/components/motion/MotionStag
 const PROJECTS = [
   {
     name: "UOL",
-    title: "A streaming product used every day.",
-    description:
-      "A subscription platform with 90,000+ paying users, live streaming, VOD, and billing flows running in production.",
+    title: "Streaming platform with daily active usage.",
+    context:
+      "Subscription product with 90,000+ paying users, live streams, VOD, and billing flows in production.",
+    responsibility:
+      "Led mobile architecture across iOS and Android, including app structure, release quality, and performance direction.",
     impact:
-      "I led the mobile architecture across iOS and Android, with a strong focus on stability, performance, and keeping the codebase maintainable.",
+      "Improved reliability in critical journeys and helped the team ship features consistently without increasing technical risk.",
   },
   {
     name: "Carrefour, Pfizer, Novartis",
-    title: "Enterprise apps with real constraints.",
-    description:
-      "These projects involved compliance, approvals, legacy systems, and delivery timelines that could not slip.",
+    title: "Enterprise mobile and platform initiatives.",
+    context:
+      "Projects shaped by compliance, approvals, legacy integrations, and delivery timelines with limited margin for delay.",
+    responsibility:
+      "Defined architecture and delivery approach with cross-functional teams, balancing technical quality with business deadlines.",
     impact:
-      "That kind of work teaches you to design around constraints early instead of fighting them late.",
+      "Delivered production systems that met operational constraints while keeping the codebase maintainable for long-term ownership.",
   },
   {
     name: "EcoCloud",
-    title: "Medical workflow apps in daily use.",
-    description:
-      "A healthcare platform focused on echocardiogram reporting, scheduling, and clinic workflows, with web and mobile usage.",
+    title: "Healthcare workflow systems in daily operation.",
+    context:
+      "Medical platform for echocardiogram reporting, scheduling, and clinic operations across web and mobile apps.",
+    responsibility:
+      "Worked on product and engineering decisions around workflow reliability, offline behavior, and performance in routine clinical use.",
     impact:
-      "I worked on product and engineering decisions that support reliable medical app flows, including reporting speed, offline continuity, and practical day-to-day use.",
+      "Supported faster reporting and more stable day-to-day usage for teams that depend on the system continuously.",
   },
 ] as const;
 
@@ -51,7 +57,10 @@ export function WorkSection() {
                   {project.title}
                 </h2>
                 <p className="section-note max-w-[40rem] text-white/62">
-                  {project.description}
+                  {project.context}
+                </p>
+                <p className="section-note max-w-[44rem] text-white/58">
+                  {project.responsibility}
                 </p>
                 <p className="section-note max-w-[44rem] text-white/52">
                   {project.impact}

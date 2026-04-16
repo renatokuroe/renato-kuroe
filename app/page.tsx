@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import { ContactSection } from "@/components/sections/ContactSection";
 import { HeroSection } from "@/components/sections/HeroSection";
-import { PrinciplesSection } from "@/components/sections/PrinciplesSection";
 import { SkillsVisualizationSection } from "@/components/sections/SkillsVisualizationSection";
 import { ThinkingSection } from "@/components/sections/ThinkingSection";
 import { WorkSection } from "@/components/sections/WorkSection";
@@ -38,20 +37,16 @@ export default function HomePage() {
 
       <HeroSection />
 
+      <Section id="work">
+        <WorkSection />
+      </Section>
+
       <Section id="thinking">
         <ThinkingSection />
       </Section>
 
       <Section id="skills">
         <SkillsVisualizationSection />
-      </Section>
-
-      <Section id="work">
-        <WorkSection />
-      </Section>
-
-      <Section id="principles">
-        <PrinciplesSection />
       </Section>
 
       <Section id="contact">
