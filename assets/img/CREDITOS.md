@@ -44,3 +44,5 @@ Na página, os SVGs aparecem em branco por filtro CSS (`brightness(0) invert(1)`
 
 `logos/uol-play.jpg` e `logos/ecocloud.jpg` (ícones de app) continuam em uso ao lado dos títulos dos cases.
 As fotos `tv-living-room.jpg` e `ultrasound-machine.jpg` deixaram de ser usadas nos cases.
+
+- `logos/gru-airport.svg` — logo do GRU Airport, Wikimedia Commons (`File:GRUairportlogo.svg`, marcado como domínio público por ser composto de texto/formas simples). Continua sendo marca registrada de terceiro; uso por conta do dono do site.
