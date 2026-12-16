@@ -35,8 +35,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://unpkg.com/lucide@1.93.0/dist/umd/lucide.min.js"></script>
 <style>
 /* Entrance animation keyframe */
 @keyframes fadeSlideIn {
@@ -94,6 +93,7 @@ window.__inViewIO.observe(el);
 document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
 })();
 </script>
+<link rel="stylesheet" href="assets/css/tailwind.css">
 </head>
 <body class="min-h-screen antialiased text-white bg-black overflow-x-hidden">
     <!-- Navigation -->
@@ -534,7 +534,7 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
       </section>
       <!-- How I Think -->
       <section id="thinking" class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll lg:px-8 lg:pt-32 max-w-6xl mr-auto ml-auto pt-20 pr-4 pl-4">
-        <div class="overflow-hidden sm:px-8 sm:py-10 bg-center bg-slate-950/95 bg-[url(assets/img/network-dark.jpg)] bg-cover rounded-none pt-8 pr-4 pb-8 pl-4 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+        <div class="overflow-hidden sm:px-8 sm:py-10 bg-center bg-slate-950/95 bg-[url(../img/network-dark.jpg)] bg-cover rounded-none pt-8 pr-4 pb-8 pl-4 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
           <div class="absolute inset-0 bg-[#02010A]/60 pointer-events-none"></div>
           <div class="relative z-10">
           <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
