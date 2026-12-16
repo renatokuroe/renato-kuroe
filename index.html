@@ -8,6 +8,9 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://www.renatokuroe.com.br/">
+<link rel="alternate" hreflang="en" href="https://www.renatokuroe.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.renatokuroe.com.br/pt/">
+<link rel="alternate" hreflang="x-default" href="https://www.renatokuroe.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.renatokuroe.com.br/">
 <meta property="og:title" content="Renato Kuroe — Senior Mobile Engineer · Tech Lead">
@@ -18,6 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:site_name" content="Renato Kuroe">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:image:alt" content="Renato Kuroe — I build mobile systems used in real products">
 <meta name="twitter:title" content="Renato Kuroe — Senior Mobile Engineer · Tech Lead">
 <meta name="twitter:description" content="Renato Kuroe, Senior Mobile Engineer and Tech Lead. I build iOS, Android and Flutter apps used in production across streaming, enterprise and healthcare.">
@@ -28,7 +32,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://www.renatokuroe.com.br/#website","url":"https://www.renatokuroe.com.br/","name":"Renato Kuroe","inLanguage":"en"},
 {"@type":"ProfilePage","@id":"https://www.renatokuroe.com.br/#page","url":"https://www.renatokuroe.com.br/","name":"Renato Kuroe — Senior Mobile Engineer · Tech Lead","isPartOf":{"@id":"https://www.renatokuroe.com.br/#website"},"mainEntity":{"@id":"https://www.renatokuroe.com.br/#person"}},
-{"@type":"Person","@id":"https://www.renatokuroe.com.br/#person","name":"Renato Kuroe","jobTitle":"Senior Mobile Engineer · Tech Lead","description":"Renato Kuroe, Senior Mobile Engineer and Tech Lead. I build iOS, Android and Flutter apps used in production across streaming, enterprise and healthcare.","url":"https://www.renatokuroe.com.br/","email":"mailto:hello@renatokuroe.com","image":"https://www.renatokuroe.com.br/assets/img/og-image.jpg","sameAs":["https://www.linkedin.com/in/renatokuroe/"],"knowsAbout":["Flutter","iOS","Android","Swift","Kotlin","Mobile app architecture","Technical leadership"]}
+{"@type":"Person","@id":"https://www.renatokuroe.com.br/#person","name":"Renato Kuroe","jobTitle":"Senior Mobile Engineer · Tech Lead","description":"Renato Kuroe, Senior Mobile Engineer and Tech Lead. I build iOS, Android and Flutter apps used in production across streaming, enterprise and healthcare.","url":"https://www.renatokuroe.com.br/","email":"mailto:contato@renatokuroe.com.br","image":"https://www.renatokuroe.com.br/assets/img/og-image.jpg","sameAs":["https://www.linkedin.com/in/renatokuroe/"],"knowsAbout":["Flutter","iOS","Android","Swift","Kotlin","Mobile app architecture","Technical leadership"]}
 ]}
 </script>
 <!-- Design System: referencias/mira-design-system (classes, styles and animations reused as-is) -->
@@ -114,6 +118,7 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
 <a href="#skills" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors">SKILLS</a>
 <a href="#contact" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors">CONTACT</a>
               </nav>
+              <!--LANG--><div class="flex items-center gap-2 text-[11px] font-medium tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"><span class="text-white" aria-current="true">EN</span><span class="text-white/30" aria-hidden="true">/</span><a href="pt/" hreflang="pt-BR" lang="pt-BR" class="inline-flex items-center text-white/70 hover:text-white transition-colors" aria-label="Versão em português">PT</a></div><!--/LANG-->
               <div class="h-5 w-px bg-white/15"></div>
               <div class="flex items-center gap-3">
                 <a href="#contact" class="text-[11px] font-semibold text-black tracking-tight bg-white hover:bg-white/90 transition-colors px-5 py-2">LET'S TALK</a>
@@ -123,6 +128,8 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
         </div>
 
         <!-- Mobile menu icon -->
+        <div class="flex items-center gap-4 lg:hidden">
+        <!--LANG--><div class="flex items-center gap-2 text-[11px] font-medium tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"><span class="text-white" aria-current="true">EN</span><span class="text-white/30" aria-hidden="true">/</span><a href="pt/" hreflang="pt-BR" lang="pt-BR" class="inline-flex items-center h-11 px-1 text-white/70 hover:text-white transition-colors" aria-label="Versão em português">PT</a></div><!--/LANG-->
         <button id="nav-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" class="inline-flex hover:bg-white/10 lg:hidden text-slate-100 bg-white/5 w-11 h-11 border-white/15 border rounded-sm items-center justify-center" aria-label="Open navigation">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="4" x2="20" y1="6" y2="6"></line>
@@ -130,6 +137,7 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
             <line x1="4" x2="20" y1="18" y2="18"></line>
           </svg>
         </button>
+        </div>
       </div>
       <!-- Mobile navigation -->
       <div id="mobile-nav" class="hidden lg:hidden absolute left-0 right-0 top-full px-4">
@@ -643,8 +651,8 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
               I'm open to product, platform, and technical leadership work.
             </h2>
             <div class="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-              <a href="mailto:hello@renatokuroe.com" class="inline-flex h-11 w-full sm:w-auto items-center justify-center rounded-sm bg-slate-50 px-8 text-sm font-medium text-slate-950 transition-colors hover:bg-white shadow-[0_0_20px_rgba(255,255,255,0.1)]" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
-                hello@renatokuroe.com
+              <a href="mailto:contato@renatokuroe.com.br" class="inline-flex h-11 w-full sm:w-auto items-center justify-center rounded-sm bg-slate-50 px-8 text-sm font-medium text-slate-950 transition-colors hover:bg-white shadow-[0_0_20px_rgba(255,255,255,0.1)]" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+                contato@renatokuroe.com.br
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 h-4 w-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
               </a>
               <a href="https://www.linkedin.com/in/renatokuroe/" target="_blank" rel="noopener" class="inline-flex h-11 w-full sm:w-auto items-center justify-center rounded-sm border border-white/10 bg-slate-900/80 px-8 text-sm font-medium text-slate-50 transition-colors hover:bg-slate-800" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
@@ -671,12 +679,12 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
                   </div>
                   <span class="text-slate-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
                 </a>
-                <a href="mailto:hello@renatokuroe.com" class="flex items-center justify-between sm:border-t-0 sm:border-l hover:bg-slate-900/60 transition-colors border-slate-800/80 border-t pt-4 pr-5 pb-4 pl-5">
+                <a href="mailto:contato@renatokuroe.com.br" class="flex items-center justify-between sm:border-t-0 sm:border-l hover:bg-slate-900/60 transition-colors border-slate-800/80 border-t pt-4 pr-5 pb-4 pl-5">
                   <div class="flex items-center gap-3">
                     <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/15">
                       <span class="text-[10px] font-medium tracking-[0.16em] text-slate-50">@</span>
                     </span>
-                    <span class="text-sm font-medium tracking-tight text-slate-50 normal-case" style="font-family: Inter, system-ui;">hello@renatokuroe.com</span>
+                    <span class="text-sm font-medium tracking-tight text-slate-50 normal-case" style="font-family: Inter, system-ui;">contato@renatokuroe.com.br</span>
                   </div>
                   <span class="text-slate-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
                 </a>
@@ -707,7 +715,7 @@ document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
                   <div class="">
                     <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">Contact</p>
                     <ul class="mt-2 space-y-0 text-[13px] font-normal">
-                      <li><a href="mailto:hello@renatokuroe.com" class="inline-block py-2 hover:text-slate-50">hello@renatokuroe.com</a></li>
+                      <li><a href="mailto:contato@renatokuroe.com.br" class="inline-block py-2 hover:text-slate-50">contato@renatokuroe.com.br</a></li>
                       <li><a href="https://www.linkedin.com/in/renatokuroe/" target="_blank" rel="noopener" class="inline-block py-2 hover:text-slate-50">LinkedIn</a></li>
                     </ul>
                   </div>

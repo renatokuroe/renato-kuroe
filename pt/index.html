@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renato Kuroe — Engenheiro Mobile Sênior · Tech Lead</title>
+<meta name="description" content="Renato Kuroe, Engenheiro Mobile Sênior e Tech Lead. Construo apps iOS, Android e Flutter usados em produção em streaming, corporativo e saúde.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://www.renatokuroe.com.br/pt/">
+<link rel="alternate" hreflang="en" href="https://www.renatokuroe.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.renatokuroe.com.br/pt/">
+<link rel="alternate" hreflang="x-default" href="https://www.renatokuroe.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.renatokuroe.com.br/pt/">
+<meta property="og:title" content="Renato Kuroe — Engenheiro Mobile Sênior · Tech Lead">
+<meta property="og:description" content="Renato Kuroe, Engenheiro Mobile Sênior e Tech Lead. Construo apps iOS, Android e Flutter usados em produção em streaming, corporativo e saúde.">
+<meta property="og:image" content="https://www.renatokuroe.com.br/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="Renato Kuroe">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image:alt" content="Renato Kuroe — Eu construo sistemas mobile usados em produtos reais">
+<meta name="twitter:title" content="Renato Kuroe — Engenheiro Mobile Sênior · Tech Lead">
+<meta name="twitter:description" content="Renato Kuroe, Engenheiro Mobile Sênior e Tech Lead. Construo apps iOS, Android e Flutter usados em produção em streaming, corporativo e saúde.">
+<meta name="twitter:image" content="https://www.renatokuroe.com.br/assets/img/og-image.jpg">
+<meta name="author" content="Renato Kuroe">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://www.renatokuroe.com.br/#website","url":"https://www.renatokuroe.com.br/","name":"Renato Kuroe","inLanguage":"en"},
+{"@type":"ProfilePage","@id":"https://www.renatokuroe.com.br/pt/#page","url":"https://www.renatokuroe.com.br/pt/","inLanguage":"pt-BR","name":"Renato Kuroe — Engenheiro Mobile Sênior · Tech Lead","isPartOf":{"@id":"https://www.renatokuroe.com.br/#website"},"mainEntity":{"@id":"https://www.renatokuroe.com.br/#person"}},
+{"@type":"Person","@id":"https://www.renatokuroe.com.br/#person","name":"Renato Kuroe","jobTitle":"Engenheiro Mobile Sênior · Tech Lead","description":"Renato Kuroe, Engenheiro Mobile Sênior e Tech Lead. Construo apps iOS, Android e Flutter usados em produção em streaming, corporativo e saúde.","url":"https://www.renatokuroe.com.br/","email":"mailto:contato@renatokuroe.com.br","image":"https://www.renatokuroe.com.br/assets/img/og-image.jpg","sameAs":["https://www.linkedin.com/in/renatokuroe/"],"knowsAbout":["Flutter","iOS","Android","Swift","Kotlin","Mobile app architecture","Technical leadership"]}
+]}
+</script>
+<!-- Design System: referencias/mira-design-system (classes, styles and animations reused as-is) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@1.93.0/dist/umd/lucide.min.js"></script>
+<style>
+/* Entrance animation keyframe */
+@keyframes fadeSlideIn {
+0% {
+opacity: 0;
+transform: translateY(20px);
+}
+100% {
+opacity: 1;
+transform: translateY(0);
+}
+}
+/* Default: paused for scroll animations */
+.animate-on-scroll {
+animation-play-state: paused !important;
+will-change: opacity, transform;
+}
+/* Activated by JS */
+.animate-on-scroll.animate {
+animation-play-state: running !important;
+}
+</style><style id="border-gradient-shared-style">
+[style*="--border-gradient"]::before {
+content: "";
+position: absolute;
+inset: 0;
+padding: 1px;
+border-radius: var(--border-radius-before, inherit);
+-webkit-mask: linear-gradient(#fff 0 0) content-box,
+linear-gradient(#fff 0 0);
+-webkit-mask-composite: xor;
+mask-composite: exclude;
+background: var(--border-gradient);
+pointer-events: none;
+}</style>
+<script>
+/* Animation on scroll when visible */
+(function () {
+const once = true;
+if (!window.__inViewIO) {
+window.__inViewIO = new IntersectionObserver((entries) => {
+entries.forEach((entry) => {
+if (entry.isIntersecting) {
+entry.target.classList.add("animate");
+if (once) window.__inViewIO.unobserve(entry.target);
+}
+});
+}, { threshold: 0.2, rootMargin: "0px 0px -10% 0px" });
+}
+window.initInViewAnimations = function (selector = ".animate-on-scroll") {
+document.querySelectorAll(selector).forEach((el) => {
+window.__inViewIO.observe(el);
+});
+};
+document.addEventListener("DOMContentLoaded", () => initInViewAnimations());
+})();
+</script>
+<link rel="stylesheet" href="../assets/css/tailwind.css">
+</head>
+<body class="min-h-screen antialiased text-white bg-black overflow-x-hidden">
+    <!-- Navigation -->
+    <header class="z-20 [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] relative">
+      <div class="flex [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] lg:px-8 lg:pb-6 w-full max-w-6xl mr-auto ml-auto pt-6 pr-4 pb-6 pl-4 items-center justify-between">
+        <!-- Wordmark (text; replaces the reference logo) -->
+        <a href="#top" class="inline-flex items-baseline gap-1.5 h-[40px] items-center" aria-label="Renato Kuroe">
+          <span class="text-lg font-semibold text-slate-50 tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Renato</span>
+          <span class="text-lg italic text-slate-100 tracking-tight" style="font-family: 'Playfair Display', ui-serif, Georgia, 'Times New Roman', serif">Kuroe</span>
+        </a>
+
+        <div class="hidden lg:flex items-center space-x-3">
+          <div class="relative" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+            <div class="hidden lg:flex items-center gap-8" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+              <nav class="flex items-center gap-8">
+<a href="#work" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors">PROJETOS</a>
+<a href="#thinking" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors">COMO EU PENSO</a>
+<a href="#skills" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors">COMPETÊNCIAS</a>
+<a href="#contact" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors">CONTATO</a>
+              </nav>
+              <!--LANG--><div class="flex items-center gap-2 text-[11px] font-medium tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"><a href="../" hreflang="en" lang="en" class="inline-flex items-center text-white/70 hover:text-white transition-colors" aria-label="English version">EN</a><span class="text-white/30" aria-hidden="true">/</span><span class="text-white" aria-current="true">PT</span></div><!--/LANG-->
+              <div class="h-5 w-px bg-white/15"></div>
+              <div class="flex items-center gap-3">
+                <a href="#contact" class="text-[11px] font-semibold text-black tracking-tight bg-white hover:bg-white/90 transition-colors px-5 py-2">VAMOS CONVERSAR</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile menu icon -->
+        <div class="flex items-center gap-4 lg:hidden">
+        <!--LANG--><div class="flex items-center gap-2 text-[11px] font-medium tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"><a href="../" hreflang="en" lang="en" class="inline-flex items-center h-11 px-1 text-white/70 hover:text-white transition-colors" aria-label="English version">EN</a><span class="text-white/30" aria-hidden="true">/</span><span class="text-white" aria-current="true">PT</span></div><!--/LANG-->
+        <button id="nav-toggle" type="button" aria-controls="mobile-nav" aria-expanded="false" class="inline-flex hover:bg-white/10 lg:hidden text-slate-100 bg-white/5 w-11 h-11 border-white/15 border rounded-sm items-center justify-center" aria-label="Abrir navegação">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+        </div>
+      </div>
+      <!-- Mobile navigation -->
+      <div id="mobile-nav" class="hidden lg:hidden absolute left-0 right-0 top-full px-4">
+        <nav class="flex flex-col bg-[#02010A] border border-white/10 px-5 pt-2 pb-5 shadow-xl" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+          <a href="#work" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors py-3 border-b border-white/5">PROJETOS</a>
+          <a href="#thinking" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors py-3 border-b border-white/5">COMO EU PENSO</a>
+          <a href="#skills" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors py-3 border-b border-white/5">COMPETÊNCIAS</a>
+          <a href="#contact" class="text-[11px] font-medium text-white/70 tracking-tight hover:text-white transition-colors py-3 border-b border-white/5">CONTATO</a>
+          <a href="#contact" class="mt-4 text-center text-[11px] font-semibold text-black tracking-tight bg-white hover:bg-white/90 transition-colors px-5 py-3">VAMOS CONVERSAR</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="z-10 pb-0 relative">
+      <!-- Hero -->
+      <section class="flex flex-col max-w-6xl mr-auto ml-auto pt-16 pr-4 pl-4 lg:px-8 lg:pt-32 relative isolate overflow-hidden">
+        <div class="aura-background-component pointer-events-none absolute inset-0 z-0 w-full h-full overflow-hidden saturate-150 bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-none" data-alpha-mask="80" style="position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; overflow: hidden; pointer-events: none; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0; -webkit-mask-image: linear-gradient(transparent, black 0%, black 80%, transparent); mask-image: linear-gradient(transparent, black 0%, black 80%, transparent);">
+          <div data-us-project="bcBYZIStYXwiogchBNHO" class="absolute inset-0 z-0 w-full h-full" style="position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%;"></div>
+          <script type="text/javascript" class="">
+            !function () {
+              function initUnicornStudio() {
+                if (window.UnicornStudio && !window.UnicornStudio.isInitialized) {
+                  UnicornStudio.init();
+                  window.UnicornStudio.isInitialized = true;
+                }
+              }
+
+              if (!window.UnicornStudio || !window.UnicornStudio.init) {
+                window.UnicornStudio = window.UnicornStudio || { isInitialized: false };
+                var i = document.createElement("script");
+                i.src = "https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.29/dist/unicornStudio.umd.js";
+                i.onload = initUnicornStudio;
+                (document.head || document.body).appendChild(i);
+              } else if (document.readyState === "loading") {
+                document.addEventListener("DOMContentLoaded", initUnicornStudio, { once: true });
+              } else {
+                initUnicornStudio();
+              }
+            }();
+          </script>
+        </div>
+        <div class="text-center max-w-3xl mx-auto relative z-10">
+          <!-- Role strip -->
+          <div class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.2s_both] mb-6 space-y-3 items-center">
+            <div class="flex items-center space-x-3">
+              <p class="text-[10px] font-medium uppercase tracking-[0.2em] text-slate-200/80" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+                Engenheiro Mobile Sênior · Tech Lead
+              </p>
+            </div>
+          </div>
+
+          <!-- Headline -->
+          <div class="space-y-4">
+            <h1 class="sm:text-5xl lg:text-6xl [animation:fadeSlideIn_0.8s_ease-out_0.3s_both] text-4xl font-semibold text-slate-50 tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+              Eu construo sistemas mobile
+            </h1>
+            <div class="flex flex-col sm:flex-row sm:justify-center [animation:fadeSlideIn_0.8s_ease-out_0.4s_both] gap-x-1 gap-y-1 items-center">
+              <p class="sm:text-5xl lg:text-6xl text-4xl italic text-slate-100 tracking-tight" style="font-family: 'Playfair Display', ui-serif, Georgia, 'Times New Roman', serif">
+                usados em produtos reais
+              </p>
+            </div>
+          </div>
+
+          <!-- Subheadline -->
+          <p class="sm:text-base [animation:fadeSlideIn_0.8s_ease-out_0.5s_both] text-sm font-normal text-slate-200/80 max-w-xl mt-5 mr-auto ml-auto" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+            Com usuários reais e restrições reais.
+          </p>
+
+          <!-- CTA -->
+          <div class="flex flex-col sm:flex-row sm:justify-center [animation:fadeSlideIn_0.8s_ease-out_0.6s_both] mt-8 gap-x-4 gap-y-4 items-center">
+            <a href="#contact" class="relative cursor-pointer inline-flex items-center justify-center bg-black/60 hover:bg-black/70 text-xs font-medium text-white tracking-tight pt-3 pb-3 px-8 rounded-md border-none transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400/80 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+              <!-- Left glow -->
+              <div class="pointer-events-none absolute inset-y-[-40px] left-[-2px] w-[2px]" style="background: linear-gradient(
+        transparent,
+        rgba(255,255,255,0.2) 40px,
+        rgba(255,255,255,0.7) 40px,
+        white,
+        rgba(255,255,255,0.7) calc(100% - 40px),
+        rgba(255,255,255,0.2) calc(100% - 40px),
+        transparent
+      );">
+                <div class="absolute inset-0 blur-[4px] opacity-80 bg-inherit"></div>
+                <div class="hover-blur-left absolute inset-0 blur-[10px] opacity-0 bg-inherit"></div>
+              </div>
+
+              <!-- Right glow -->
+              <div class="pointer-events-none absolute inset-y-[-40px] right-[-2px] w-[2px]" style="background: linear-gradient(
+        transparent,
+        rgba(255,255,255,0.2) 40px,
+        rgba(255,255,255,0.7) 40px,
+        white,
+        rgba(255,255,255,0.7) calc(100% - 40px),
+        rgba(255,255,255,0.2) calc(100% - 40px),
+        transparent
+      );">
+                <div class="absolute inset-0 blur-[4px] opacity-80 bg-inherit"></div>
+                <div class="hover-blur-right absolute inset-0 blur-[10px] opacity-0 bg-inherit"></div>
+              </div>
+
+              <!-- Top glow -->
+              <div class="pointer-events-none absolute left-[-40px] right-[-40px] top-[-2px] h-[2px]" style="background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.2) 40px,
+        rgba(255,255,255,0.7) 40px,
+        white,
+        rgba(255,255,255,0.7) calc(100% - 40px),
+        rgba(255,255,255,0.2) calc(100% - 40px),
+        transparent
+      );">
+                <div class="absolute inset-0 blur-[4px] opacity-80 bg-inherit"></div>
+                <div class="hover-blur-top absolute inset-0 blur-[10px] opacity-0 bg-inherit"></div>
+              </div>
+
+              <!-- Bottom glow -->
+              <div class="pointer-events-none absolute left-[-40px] right-[-40px] bottom-[-2px] h-[2px]" style="background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.2) 40px,
+        rgba(255,255,255,0.7) 40px,
+        white,
+        rgba(255,255,255,0.7) calc(100% - 40px),
+        rgba(255,255,255,0.2) calc(100% - 40px),
+        transparent
+      );">
+                <div class="absolute inset-0 blur-[4px] opacity-80 bg-inherit"></div>
+                <div class="hover-blur-bottom absolute inset-0 blur-[10px] opacity-0 bg-inherit"></div>
+              </div>
+
+              <!-- Soft radial glow -->
+              <div class="hover-radial-glow pointer-events-none absolute inset-[-20px] opacity-0 bg-[radial-gradient(circle,rgba(56,189,248,0.25),transparent_60%)] blur-[18px]"></div>
+
+              <!-- Text -->
+              <span class="relative z-10">VAMOS CONVERSAR</span>
+
+              <style>
+                a:hover .hover-blur-left,
+                a:hover .hover-blur-right,
+                a:hover .hover-blur-top,
+                a:hover .hover-blur-bottom {
+                  opacity: 1;
+                }
+                a:hover .hover-radial-glow {
+                  opacity: 1;
+                }
+              </style>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero visual: window frame + stats row (real numbers only, no charts) -->
+        <div class="[animation:fadeSlideIn_0.8s_ease-out_0.7s_both] w-full mt-14 relative z-10">
+          <div class="sm:pr-4 sm:pl-4 bg-gradient-to-br from-black/10 to-black/0 max-w-5xl rounded-3xl mr-auto ml-auto pt-4 pr-2 pb-4 pl-2 relative shadow-[0_24px_80px_rgba(0,0,0,0.8)] backdrop-blur space-y-4" style=" position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 24px; mask-image: linear-gradient(180deg, transparent, black 0%, black 80%, transparent); -webkit-mask-image: linear-gradient(180deg, transparent, black 0%, black 80%, transparent);">
+            <div class="flex bg-slate-900/80 rounded-2xl px-4 py-3 items-center justify-between">
+              <div class="flex items-center space-x-2">
+                <span class="h-2.5 w-2.5 rounded-full bg-red-400/80"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-amber-300/80"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-sky-400/80"></span>
+                <span class="ml-3 text-[11px] font-medium tracking-tight text-slate-300" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+                  Mobile, em produção
+                </span>
+              </div>
+              <div class="flex items-center gap-2 text-slate-400">
+                <span class="flex h-6 w-6 items-center justify-center" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sun-medium" aria-hidden="true" class="lucide lucide-sun-medium h-3 w-3"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v1"></path><path d="M12 20v1"></path><path d="M3 12h1"></path><path d="M20 12h1"></path><path d="m18.364 5.636-.707.707"></path><path d="m6.343 17.657-.707.707"></path><path d="m5.636 5.636.707.707"></path><path d="m17.657 17.657.707.707"></path></svg>
+                </span>
+                <span class="flex h-6 w-6 items-center justify-center" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bell" aria-hidden="true" class="lucide lucide-bell h-3 w-3"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg>
+                </span>
+              </div>
+            </div>
+            <div class="grid gap-4 rounded-2xl bg-slate-900/70 p-2 sm:p-4">
+              <div class="space-y-4 rounded-2xl bg-slate-950/80 p-3 sm:p-4">
+                <div class="flex items-center justify-between">
+                  <div class="text-left">
+                    <h2 class="text-sm font-medium tracking-tight text-slate-100" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Apps</h2>
+                  </div>
+                  <span class="inline-flex items-center gap-1 rounded-full bg-slate-800/80 px-3 py-1 text-[10px] font-medium text-slate-100">
+                    <span class="h-1.5 w-1.5 rounded-full bg-sky-400"></span>
+                    Em produção
+                  </span>
+                </div>
+                <div class="grid gap-3 sm:grid-cols-3 text-left">
+                  <div class="rounded-xl border border-white/5 bg-slate-950/70 p-3">
+                    <p class="text-[11px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Downloads, cadastros, interações</p>
+                    <p class="mt-1 text-lg font-medium tracking-tight text-slate-50" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">1M+</p>
+                    <p class="mt-1 inline-flex items-center rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">somando os apps publicados</p>
+                  </div>
+                  <div class="rounded-xl border border-white/5 bg-slate-950/70 p-3">
+                    <p class="text-[11px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Assinantes pagantes · UOL</p>
+                    <p class="mt-1 text-lg font-medium tracking-tight text-slate-50" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">90.000+</p>
+                    <p class="mt-1 inline-flex items-center rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Streaming · Ao vivo e VOD</p>
+                  </div>
+                  <div class="rounded-xl border border-white/5 bg-slate-950/70 p-3">
+                    <p class="text-[11px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Plataformas</p>
+                    <p class="mt-1 text-lg font-medium tracking-tight text-slate-50" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">iOS e Android</p>
+                    <p class="mt-1 inline-flex items-center rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Flutter · Swift · Kotlin</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Clients marquee (names in text) -->
+      <section class="max-w-6xl mr-auto ml-auto pr-4 pl-4 lg:px-8">
+        <style>
+          @keyframes marquee-scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+          }
+        </style>
+        <div class="[animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll w-full pt-20 pr-6 pb-6 pl-6 relative z-10">
+          <div class="flex overflow-hidden relative w-full" style="mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);">
+            <div class="flex items-center min-w-max gap-12 sm:gap-20 lg:gap-24 pr-12 sm:pr-20 lg:pr-24" style="animation: marquee-scroll 40s linear infinite;">
+              <!-- Set 1 -->
+              <img src="../assets/img/logos/uol-play.png" alt="UOL Play" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <img src="../assets/img/logos/carrefour.svg" alt="Carrefour" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/pfizer.svg" alt="Pfizer" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/novartis.svg" alt="Novartis" class="h-6 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/ecocloud.png" alt="EcoCloud" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <img src="../assets/img/logos/uol-play.png" alt="" aria-hidden="true" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <img src="../assets/img/logos/carrefour.svg" alt="" aria-hidden="true" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/pfizer.svg" alt="" aria-hidden="true" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/novartis.svg" alt="" aria-hidden="true" class="h-6 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/ecocloud.png" alt="" aria-hidden="true" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <!-- Set 2 -->
+              <img src="../assets/img/logos/uol-play.png" alt="" aria-hidden="true" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <img src="../assets/img/logos/carrefour.svg" alt="" aria-hidden="true" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/pfizer.svg" alt="" aria-hidden="true" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/novartis.svg" alt="" aria-hidden="true" class="h-6 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/ecocloud.png" alt="" aria-hidden="true" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <img src="../assets/img/logos/uol-play.png" alt="" aria-hidden="true" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+              <img src="../assets/img/logos/carrefour.svg" alt="" aria-hidden="true" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/pfizer.svg" alt="" aria-hidden="true" class="h-9 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/novartis.svg" alt="" aria-hidden="true" class="h-6 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300" style="filter: brightness(0) invert(1);">
+              <img src="../assets/img/logos/ecocloud.png" alt="" aria-hidden="true" class="h-10 w-auto object-contain opacity-60 hover:opacity-100 transition-opacity duration-300">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Work -->
+      <section id="work" class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll lg:px-8 lg:pt-32 max-w-6xl mr-auto ml-auto pt-32 pr-6 pl-6 items-center">
+        <div class="overflow-hidden sm:px-8 sm:py-10 bg-[#02010A] text-slate-50 rounded-none pt-8 pr-4 pb-8 pl-4 relative w-full" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(59, 130, 246, 0));">
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-indigo-500/10 blur-[120px] pointer-events-none rounded-full"></div>
+          <div class="flex border-white/10 border-b pb-4 gap-x-4 gap-y-4 items-center justify-between relative z-10">
+            <span class="text-[11px] uppercase font-semibold text-cyan-400 tracking-[0.2em]">Projetos selecionados</span>
+            <a href="#contact" class="hidden text-[11px] font-medium text-slate-400 hover:text-white sm:inline-flex items-center gap-2 transition-colors">
+              Vamos conversar
+              <span class="flex h-5 w-5 items-center justify-center rounded-full bg-white/5 border border-white/10 shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
+                <i data-lucide="arrow-up-right" class="h-3 w-3"></i>
+              </span>
+            </a>
+          </div>
+          <div class="mt-8 grid gap-6 md:grid-cols-[minmax(0,2.2fr)_minmax(0,1.4fr)] items-start relative z-10">
+            <div class="text-left">
+              <h2 class="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-white to-slate-400 pb-1">
+                Plataformas de streaming, apps corporativos e sistemas em produção.
+              </h2>
+            </div>
+            <p class="sm:text-sm md:text-right md:ml-auto text-xs text-slate-400 max-w-sm leading-relaxed">
+              Meu foco é confiabilidade, performance e uma arquitetura que os times consigam evoluir ao longo do tempo.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 max-w-5xl z-10 mt-12 mr-auto ml-auto relative gap-x-6 gap-y-6">
+            <!-- Case 01 -->
+            <div class="group overflow-hidden transition-all duration-500 bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-none p-5 relative shadow-xl md:col-span-2" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+              <div class="w-full h-[280px] md:h-[360px] rounded-none relative border border-white/5 bg-[#05080F] flex items-center justify-center overflow-hidden shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.1),transparent_60%)]"></div>
+                <!-- Logo mix: DS "beam" illustration (problem card 1), clients and constraints flowing into production -->
+                <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 400 280" preserveAspectRatio="none" fill="none" aria-hidden="true">
+                  <defs>
+                    <filter id="beam-glow" x="-50%" y="-50%" width="200%" height="200%">
+                      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur"></feGaussianBlur>
+                      <feMerge>
+                        <feMergeNode in="blur"></feMergeNode>
+                        <feMergeNode in="SourceGraphic"></feMergeNode>
+                      </feMerge>
+                    </filter>
+                  </defs>
+                  <path d="M 120 62 C 160 62, 180 140, 200 140" stroke="rgba(56,189,248,0.15)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+                  <path d="M 120 62 C 160 62, 180 140, 200 140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 240" fill="none" filter="url(#beam-glow)" vector-effect="non-scaling-stroke">
+                    <animate attributeName="stroke-dashoffset" values="40;-240" dur="3s" begin="0s" repeatCount="indefinite"></animate>
+                  </path>
+                  <path d="M 120 140 L 200 140" stroke="rgba(56,189,248,0.15)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+                  <path d="M 120 140 L 200 140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 240" fill="none" filter="url(#beam-glow)" vector-effect="non-scaling-stroke">
+                    <animate attributeName="stroke-dashoffset" values="40;-240" dur="3s" begin="1s" repeatCount="indefinite"></animate>
+                  </path>
+                  <path d="M 120 218 C 160 218, 180 140, 200 140" stroke="rgba(56,189,248,0.15)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+                  <path d="M 120 218 C 160 218, 180 140, 200 140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 240" fill="none" filter="url(#beam-glow)" vector-effect="non-scaling-stroke">
+                    <animate attributeName="stroke-dashoffset" values="40;-240" dur="3s" begin="2s" repeatCount="indefinite"></animate>
+                  </path>
+                  <path d="M 280 62 C 240 62, 220 140, 200 140" stroke="rgba(56,189,248,0.15)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+                  <path d="M 280 62 C 240 62, 220 140, 200 140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 240" fill="none" filter="url(#beam-glow)" vector-effect="non-scaling-stroke">
+                    <animate attributeName="stroke-dashoffset" values="40;-240" dur="3s" begin="0.5s" repeatCount="indefinite"></animate>
+                  </path>
+                  <path d="M 280 140 L 200 140" stroke="rgba(56,189,248,0.15)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+                  <path d="M 280 140 L 200 140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 240" fill="none" filter="url(#beam-glow)" vector-effect="non-scaling-stroke">
+                    <animate attributeName="stroke-dashoffset" values="40;-240" dur="3s" begin="1.5s" repeatCount="indefinite"></animate>
+                  </path>
+                  <path d="M 280 218 C 240 218, 220 140, 200 140" stroke="rgba(56,189,248,0.15)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"></path>
+                  <path d="M 280 218 C 240 218, 220 140, 200 140" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-dasharray="40 240" fill="none" filter="url(#beam-glow)" vector-effect="non-scaling-stroke">
+                    <animate attributeName="stroke-dashoffset" values="40;-240" dur="3s" begin="2.5s" repeatCount="indefinite"></animate>
+                  </path>
+                </svg>
+                <div class="absolute left-[5%] w-[25%] top-[22%] flex items-center justify-center gap-2 px-3 py-2.5 rounded-none border border-white/10 bg-[#0F172A] shadow-md z-10 group-hover:border-blue-500/30 transition-colors -translate-y-1/2"><img src="../assets/img/logos/carrefour.svg" alt="Carrefour" class="h-6 w-auto max-w-full object-contain" style="filter: brightness(0) invert(1);"></div>
+                <div class="absolute left-[5%] w-[25%] top-[50%] flex items-center justify-center gap-2 px-3 py-2.5 rounded-none border border-white/10 bg-[#0F172A] shadow-md z-10 group-hover:border-blue-500/30 transition-colors -translate-y-1/2"><img src="../assets/img/logos/pfizer.svg" alt="Pfizer" class="h-6 w-auto max-w-full object-contain" style="filter: brightness(0) invert(1);"></div>
+                <div class="absolute left-[5%] w-[25%] top-[78%] flex items-center justify-center gap-2 px-3 py-2.5 rounded-none border border-white/10 bg-[#0F172A] shadow-md z-10 group-hover:border-blue-500/30 transition-colors -translate-y-1/2"><img src="../assets/img/logos/novartis.svg" alt="Novartis" class="h-4 w-auto max-w-full object-contain" style="filter: brightness(0) invert(1);"></div>
+                <div class="absolute right-[5%] w-[25%] top-[22%] flex items-center justify-center gap-2 px-3 py-2.5 rounded-none border border-white/10 bg-[#0F172A] shadow-md z-10 group-hover:border-blue-500/30 transition-colors -translate-y-1/2"><i data-lucide="shield-check" class="w-4 h-4 text-slate-300 shrink-0" aria-hidden="true"></i><span class="sr-only sm:hidden">Compliance</span><span class="hidden sm:inline text-xs font-medium text-slate-300 truncate">Compliance</span></div>
+                <div class="absolute right-[5%] w-[25%] top-[50%] flex items-center justify-center gap-2 px-3 py-2.5 rounded-none border border-white/10 bg-[#0F172A] shadow-md z-10 group-hover:border-blue-500/30 transition-colors -translate-y-1/2"><i data-lucide="plug" class="w-4 h-4 text-slate-300 shrink-0" aria-hidden="true"></i><span class="sr-only sm:hidden">Integrações legadas</span><span class="hidden sm:inline text-xs font-medium text-slate-300 truncate">Integrações legadas</span></div>
+                <div class="absolute right-[5%] w-[25%] top-[78%] flex items-center justify-center gap-2 px-3 py-2.5 rounded-none border border-white/10 bg-[#0F172A] shadow-md z-10 group-hover:border-blue-500/30 transition-colors -translate-y-1/2"><i data-lucide="calendar-clock" class="w-4 h-4 text-slate-300 shrink-0" aria-hidden="true"></i><span class="sr-only sm:hidden">Prazos de entrega</span><span class="hidden sm:inline text-xs font-medium text-slate-300 truncate">Prazos de entrega</span></div>
+                <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-24 h-24 z-10">
+                  <div class="absolute inset-0 bg-blue-500/30 blur-xl rounded-none"></div>
+                  <svg class="absolute inset-0 w-full h-full text-[#0B0F19] drop-shadow-[0_0_12px_rgba(59,130,246,0.8)]" viewBox="0 0 100 100">
+                    <polygon points="50,5 95,27.5 95,72.5 50,95 5,72.5 5,27.5" fill="currentColor" stroke="rgba(96,165,250,0.8)" stroke-width="1.5"></polygon>
+                  </svg>
+                  <div class="relative z-10 flex flex-col items-center">
+                    <i data-lucide="smartphone" class="w-6 h-6 text-blue-100 mb-1"></i>
+                    <span class="text-[10px] font-medium text-blue-50">PRODUÇÃO</span>
+                  </div>
+                </div>
+                <div class="absolute left-4 top-3 md:top-auto md:left-5 md:bottom-5 z-10">
+                  <span class="text-[11px] uppercase font-semibold text-cyan-400 tracking-[0.2em]">01 · Corporativo</span>
+                </div>
+              </div>
+              <div class="relative z-10 mt-6">
+                <div class="flex items-center gap-3 mb-3">
+                  <div class="flex h-8 w-8 items-center justify-center rounded-none bg-[#1E293B] border border-white/10 shadow-inner">
+                    <i data-lucide="building-2" class="h-4 w-4 text-slate-300"></i>
+                  </div>
+                  <h3 class="text-base font-normal text-slate-50">Carrefour, Pfizer, Novartis</h3>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">Iniciativas corporativas de mobile e plataforma.</p>
+                <div class="mt-4 grid md:grid-cols-3 gap-x-6 gap-y-3">
+                  <p class="text-sm text-slate-400 leading-relaxed">Projetos moldados por compliance, aprovações, integrações legadas e prazos de entrega com pouca margem para atraso.</p>
+                  <p class="text-sm text-slate-400 leading-relaxed">Defini a arquitetura e a abordagem de entrega com times multidisciplinares, equilibrando qualidade técnica e prazos do negócio.</p>
+                  <p class="text-sm text-slate-400 leading-relaxed">Entreguei sistemas em produção que atenderam às restrições operacionais, mantendo o código sustentável para o longo prazo.</p>
+                </div>
+                <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Corporativo · Compliance e entrega</span><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Times multidisciplinares</span></div>
+              </div>
+            </div>
+            <!-- Case 02 -->
+            <div class="group overflow-hidden transition-all duration-500 bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-none p-5 relative shadow-xl" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+              <div class="w-full h-[280px] rounded-none relative border border-white/5 bg-[#05080F] flex items-end overflow-hidden shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+                <img src="../assets/img/uol-play-banner.jpg" alt="Arte do catálogo de streaming do UOL Play" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-top opacity-80">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.1),transparent_60%)]"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#05080F] to-transparent"></div>
+                <div class="relative z-10 flex w-full items-end justify-between gap-4 p-5">
+                  <span class="text-[11px] uppercase font-semibold text-cyan-400 tracking-[0.2em]">02 · Streaming</span>
+                  <div class="text-right">
+                    <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-sky-300">90.000+</p>
+                    <p class="text-[11px] text-slate-400">assinantes pagantes</p>
+                  </div>
+                </div>
+              </div>
+              <div class="relative z-10 mt-6">
+                <div class="flex items-center gap-3 mb-3">
+                  <div class="flex h-8 w-8 items-center justify-center overflow-hidden rounded-none bg-[#1E293B] border border-white/10 shadow-inner">
+                    <img src="../assets/img/logos/uol-play.jpg" alt="UOL Play" class="h-full w-full object-cover">
+                  </div>
+                  <h3 class="text-base font-normal text-slate-50">UOL Play</h3>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">Plataforma de streaming com uso ativo diário.</p>
+                <div class="mt-4 grid gap-x-6 gap-y-3">
+                  <p class="text-sm text-slate-400 leading-relaxed">Produto por assinatura com mais de 90.000 assinantes pagantes, transmissões ao vivo, VOD e fluxos de cobrança em produção.</p>
+                  <p class="text-sm text-slate-400 leading-relaxed">Liderei a arquitetura mobile em iOS e Android, incluindo estrutura dos apps, qualidade das releases e direção de performance.</p>
+                  <p class="text-sm text-slate-400 leading-relaxed">Melhorei a confiabilidade em jornadas críticas e ajudei o time a entregar funcionalidades com consistência, sem aumentar o risco técnico.</p>
+                </div>
+                <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Streaming · Ao vivo e VOD</span><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">iOS e Android</span></div>
+              </div>
+            </div>
+            <!-- Case 03 -->
+            <div class="group overflow-hidden transition-all duration-500 bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-none p-5 relative shadow-xl" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+              <div class="w-full h-[280px] rounded-none relative border border-white/5 bg-[#05080F] flex items-end overflow-hidden shadow-[inset_0_1px_0_rgba(255,255,255,0.05)]">
+                <img src="../assets/img/ecocloud-banner.png" alt="Telas do app EcoCloud para laudos de ecocardiograma" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-left md:object-[20%_center] opacity-80">
+                <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(59,130,246,0.1),transparent_60%)]"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#05080F] to-transparent"></div>
+                <div class="relative z-10 flex w-full items-end justify-between gap-4 p-5">
+                  <span class="text-[11px] uppercase font-semibold text-cyan-400 tracking-[0.2em]">03 · Saúde</span>
+                  
+                </div>
+              </div>
+              <div class="relative z-10 mt-6">
+                <div class="flex items-center gap-3 mb-3">
+                  <div class="flex h-8 w-8 items-center justify-center overflow-hidden rounded-none bg-[#1E293B] border border-white/10 shadow-inner">
+                    <img src="../assets/img/logos/ecocloud.jpg" alt="EcoCloud" class="h-full w-full object-cover">
+                  </div>
+                  <h3 class="text-base font-normal text-slate-50">EcoCloud</h3>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">Sistemas de fluxo de trabalho em saúde, em operação diária.</p>
+                <div class="mt-4 grid gap-x-6 gap-y-3">
+                  <p class="text-sm text-slate-400 leading-relaxed">Plataforma médica para laudos de ecocardiograma, agendamento e operação de clínicas, em apps web e mobile.</p>
+                  <p class="text-sm text-slate-400 leading-relaxed">Atuei em decisões de produto e engenharia sobre confiabilidade dos fluxos, funcionamento offline e performance no uso clínico de rotina.</p>
+                  <p class="text-sm text-slate-400 leading-relaxed">Contribuí para laudos mais rápidos e um uso diário mais estável para equipes que dependem do sistema o tempo todo.</p>
+                </div>
+                <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Laudos de ecocardiograma</span><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Operação de clínicas</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- How I Think -->
+      <section id="thinking" class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll lg:px-8 lg:pt-32 max-w-6xl mr-auto ml-auto pt-20 pr-4 pl-4">
+        <div class="overflow-hidden sm:px-8 sm:py-10 bg-center bg-slate-950/95 bg-[url(../img/network-dark.jpg)] bg-cover rounded-none pt-8 pr-4 pb-8 pl-4 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+          <div class="absolute inset-0 bg-[#02010A]/60 pointer-events-none"></div>
+          <div class="relative z-10">
+          <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
+            <span class="text-[11px] uppercase font-medium text-sky-300 tracking-[0.2em]" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Como eu penso</span>
+          </div>
+          <div class="mt-6 grid gap-6 md:grid-cols-[minmax(0,2.2fr)_minmax(0,1.4fr)] items-start">
+            <div class="text-left">
+              <h2 class="sm:text-3xl lg:text-4xl text-2xl font-semibold text-slate-50 tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Procuro manter o trabalho prático.</h2>
+            </div>
+            <p class="sm:text-sm md:ml-auto md:text-right text-sm text-slate-300 max-w-md" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Não é glamoroso, mas evita muito retrabalho depois.</p>
+          </div>
+          <div class="grid lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] sm:pt-8 sm:pr-8 sm:pb-8 sm:pl-8 sm:gap-x-10 sm:gap-y-10 bg-slate-950/80 border-white/5 border rounded-sm mt-8 pt-6 pr-4 pb-6 pl-4 gap-x-6 gap-y-6">
+            <!-- Statement -->
+            <div class="flex flex-col justify-center">
+              <p class="text-xl font-medium tracking-tight text-slate-50 sm:text-2xl" style="font-family: 'Playfair Display', ui-serif, Georgia, 'Times New Roman', serif;">
+                “Boa engenharia deve tornar o produto mais fácil de operar.”
+              </p>
+              <div class="mt-6">
+                <p class="text-sm font-medium text-slate-100" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Renato Kuroe</p>
+                <p class="text-[11px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">Engenheiro Mobile Sênior · Tech Lead</p>
+              </div>
+            </div>
+            <!-- Principles card -->
+            <div class="sm:p-6 bg-[#000000]/60 border-white/10 border rounded-sm pt-5 pr-5 pb-5 pl-5 space-y-5" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+              <p class="text-sm text-slate-300 leading-relaxed">Sistemas precisam aguentar carga. E também precisam continuar claros o bastante para o próximo time trabalhar neles.</p>
+              <p class="border-t border-white/5 pt-5 text-sm text-slate-300 leading-relaxed">Isso normalmente significa pensar em objetivos de produto, arquitetura e entrega ao mesmo tempo.</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Objetivos de produto</span><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Arquitetura</span><span class="rounded-full bg-sky-500/10 px-2 py-0.5 text-[10px] text-sky-300">Entrega</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll lg:px-8 lg:pt-32 max-w-6xl mr-auto ml-auto pt-20 pr-4 pl-4">
+        <div class="overflow-hidden sm:px-8 sm:py-10 bg-gradient-to-br from-blue-500/10 to-blue-500/0 w-full rounded-none pt-8 pr-4 pb-8 pl-4 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+          <div class="flex items-center justify-between gap-4 border-b border-white/10 pb-4">
+            <span class="text-[11px] uppercase font-medium text-sky-300 tracking-[0.2em]" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Competências</span>
+          </div>
+          <div class="mt-6 grid gap-6 md:grid-cols-[minmax(0,2.2fr)_minmax(0,1.4fr)] items-start">
+            <div class="text-left">
+              <h2 class="sm:text-3xl lg:text-4xl text-2xl font-semibold text-slate-50 tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Competências que uso para construir e entregar sistemas em produção.</h2>
+            </div>
+            <p class="sm:text-sm md:ml-auto md:text-right text-sm text-slate-300 max-w-md" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Agrupadas pelo modo como eu realmente trabalho em projetos reais.</p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-y-6 sm:gap-x-6 sm:gap-y-6 mt-10">
+            <div class="overflow-hidden bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-sm pt-5 pr-5 pb-5 pl-5 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 2px">
+              <div class="flex items-center justify-between gap-3 text-[10px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+                <span class="uppercase tracking-[0.16em] text-slate-300">Mobile</span>
+                <span class="text-slate-500">#1</span>
+              </div>
+              <div class="relative overflow-hidden sm:h-56 bg-center w-full h-52 bg-cover border-0 rounded-2xl mt-4" style="background-image: url('../assets/img/phone-closeup.jpg')"><div class="absolute inset-0 bg-[#02010A]/55"></div></div>
+              <h3 class="mt-5 text-sm font-medium tracking-tight text-slate-50">Engenharia mobile em produção</h3>
+              <ul class="mt-4 space-y-2 text-[12px] text-slate-300" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Flutter</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>iOS (Swift / Obj-C)</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Android (Java / Kotlin)</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Arquitetura de apps</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Ajuste de performance</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Pipeline de publicação nas lojas</span></li>
+              </ul>
+            </div>
+            <div class="overflow-hidden bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-sm pt-5 pr-5 pb-5 pl-5 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 2px">
+              <div class="flex items-center justify-between gap-3 text-[10px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+                <span class="uppercase tracking-[0.16em] text-slate-300">Arquitetura</span>
+                <span class="text-slate-500">#2</span>
+              </div>
+              <div class="overflow-hidden sm:h-56 bg-center w-full h-52 bg-cover border-0 rounded-2xl mt-4" style="background-image: url('../assets/img/network-teal.jpg')"></div>
+              <h3 class="mt-5 text-sm font-medium tracking-tight text-slate-50">Sistemas que escalam e continuam sustentáveis</h3>
+              <ul class="mt-4 space-y-2 text-[12px] text-slate-300" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Arquitetura escalável</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Integração de APIs e backend</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Otimização de performance</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Liderança técnica</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Estratégia multiplataforma</span></li>
+              </ul>
+            </div>
+            <div class="overflow-hidden bg-gradient-to-br from-blue-500/10 to-blue-500/0 rounded-sm pt-5 pr-5 pb-5 pl-5 relative" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 2px">
+              <div class="flex items-center justify-between gap-3 text-[10px] text-slate-400" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+                <span class="uppercase tracking-[0.16em] text-slate-300">IA / Automação</span>
+                <span class="text-slate-500">#3</span>
+              </div>
+              <div class="overflow-hidden sm:h-56 bg-center w-full h-52 bg-cover border-0 rounded-2xl mt-4" style="background-image: url('../assets/img/code-editor.jpg')"></div>
+              <h3 class="mt-5 text-sm font-medium tracking-tight text-slate-50">IA em produtos reais</h3>
+              <ul class="mt-4 space-y-2 text-[12px] text-slate-300" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Integrações com LLMs</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Automação (n8n)</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Orquestração de APIs</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Funcionalidades orientadas a dados</span></li>
+                <li class="flex items-center gap-2"><span class="flex h-4 w-4 shrink-0 items-center justify-center rounded-full border border-slate-500 text-[10px] text-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-2.5 w-2.5"><path d="M20 6 9 17l-5-5"></path></svg></span><span>Cuidados com latência e confiabilidade</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll lg:px-8 lg:pt-32 max-w-6xl mr-auto ml-auto pt-20 pr-4 pl-4">
+        <div class="sm:px-10 sm:py-20 lg:py-24 bg-gradient-to-br from-blue-500/0 via-blue-500/10 to-blue-500/0 rounded-none pt-16 pr-4 pb-16 pl-4 text-center flex flex-col items-center justify-center relative overflow-hidden" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+          <div class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-500/20 blur-[120px] rounded-full pointer-events-none"></div>
+          <div class="relative z-10 flex flex-col items-center w-full">
+            <span class="text-[11px] uppercase font-medium text-sky-300 tracking-[0.2em]" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Contato</span>
+            <h2 class="mt-6 text-4xl sm:text-5xl lg:text-5xl font-semibold tracking-tight text-slate-50 max-w-3xl" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+              Estou aberto a trabalhos de produto, plataforma e liderança técnica.
+            </h2>
+            <div class="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+              <a href="mailto:contato@renatokuroe.com.br" class="inline-flex h-11 w-full sm:w-auto items-center justify-center rounded-sm bg-slate-50 px-8 text-sm font-medium text-slate-950 transition-colors hover:bg-white shadow-[0_0_20px_rgba(255,255,255,0.1)]" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+                contato@renatokuroe.com.br
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 h-4 w-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/renatokuroe/" target="_blank" rel="noopener" class="inline-flex h-11 w-full sm:w-auto items-center justify-center rounded-sm border border-white/10 bg-slate-900/80 px-8 text-sm font-medium text-slate-50 transition-colors hover:bg-slate-800" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <section class="flex flex-col [animation:fadeSlideIn_0.8s_ease-out_0.1s_both] animate-on-scroll lg:px-8 lg:pt-32 max-w-6xl mr-auto ml-auto pt-20 pr-4 pl-4 pb-10">
+        <div class="sm:px-10 sm:py-10 lg:py-12 bg-gradient-to-br from-blue-500/10 via-blue-500/0 to-blue-500/10 w-full rounded-none pt-8 pr-4 pb-8 pl-4" style="position: relative; --border-gradient: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0)); --border-radius-before: 0">
+          <footer class="text-[11px] uppercase font-medium text-sky-300 tracking-[0.2em] w-full">
+            <div class="flex flex-col items-center">
+              <!-- Social rail -->
+              <div class="grid grid-cols-1 overflow-hidden sm:grid-cols-2 bg-slate-950/80 w-full border-slate-800/80 border rounded-sm mt-2">
+                <a href="https://www.linkedin.com/in/renatokuroe/" target="_blank" rel="noopener" class="flex items-center justify-between sm:border-t-0 hover:bg-slate-900/60 transition-colors border-slate-800/80 border-t pt-4 pr-5 pb-4 pl-5">
+                  <div class="flex items-center gap-3">
+                    <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/15">
+                      <span class="text-[10px] font-medium tracking-[0.16em] text-slate-50">in</span>
+                    </span>
+                    <span class="text-sm font-medium tracking-tight text-slate-50 normal-case" style="font-family: Inter, system-ui;">LinkedIn</span>
+                  </div>
+                  <span class="text-slate-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+                </a>
+                <a href="mailto:contato@renatokuroe.com.br" class="flex items-center justify-between sm:border-t-0 sm:border-l hover:bg-slate-900/60 transition-colors border-slate-800/80 border-t pt-4 pr-5 pb-4 pl-5">
+                  <div class="flex items-center gap-3">
+                    <span class="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/15">
+                      <span class="text-[10px] font-medium tracking-[0.16em] text-slate-50">@</span>
+                    </span>
+                    <span class="text-sm font-medium tracking-tight text-slate-50 normal-case" style="font-family: Inter, system-ui;">contato@renatokuroe.com.br</span>
+                  </div>
+                  <span class="text-slate-400"><svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span>
+                </a>
+              </div>
+              <!-- Main footer grid -->
+              <div class="mt-10 grid gap-6 sm:gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] w-full normal-case tracking-normal">
+                <div class="flex flex-col justify-between gap-6">
+                  <div class="">
+                    <a href="#top" class="inline-flex items-baseline gap-1.5" aria-label="Renato Kuroe">
+                      <span class="text-lg font-semibold text-slate-50 tracking-tight" style="font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Renato</span>
+                      <span class="text-lg italic text-slate-100 tracking-tight" style="font-family: 'Playfair Display', ui-serif, Georgia, 'Times New Roman', serif">Kuroe</span>
+                    </a>
+                    <p class="mt-5 max-w-sm text-sm text-slate-300 font-normal" style="font-family: Inter, system-ui;">
+                      Eu construo sistemas mobile usados em produtos reais, com usuários reais e restrições reais.
+                    </p>
+                  </div>
+                </div>
+                <div class="grid gap-8 text-sm text-slate-200 sm:grid-cols-2" style="font-family: Inter, system-ui;">
+                  <div class="">
+                    <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">Seções</p>
+                    <ul class="mt-2 space-y-0 text-[13px] font-normal">
+                      <li><a href="#work" class="inline-block py-2 hover:text-slate-50">Projetos</a></li>
+                      <li><a href="#thinking" class="inline-block py-2 hover:text-slate-50">Como eu penso</a></li>
+                      <li><a href="#skills" class="inline-block py-2 hover:text-slate-50">Competências</a></li>
+                      <li><a href="#contact" class="inline-block py-2 hover:text-slate-50">Contato</a></li>
+                    </ul>
+                  </div>
+                  <div class="">
+                    <p class="text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">Contato</p>
+                    <ul class="mt-2 space-y-0 text-[13px] font-normal">
+                      <li><a href="mailto:contato@renatokuroe.com.br" class="inline-block py-2 hover:text-slate-50">contato@renatokuroe.com.br</a></li>
+                      <li><a href="https://www.linkedin.com/in/renatokuroe/" target="_blank" rel="noopener" class="inline-block py-2 hover:text-slate-50">LinkedIn</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <!-- Bottom legal -->
+              <div class="mt-10 border-t border-slate-900 pt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-[11px] text-slate-500 w-full normal-case tracking-normal font-normal" style="font-family: Inter, system-ui;">
+                <p>© <span id="year">2026</span> Renato Kuroe. Todos os direitos reservados.</p>
+                <div class="flex flex-wrap items-center gap-4">
+                  <a href="#top" class="inline-block py-2 hover:text-slate-300">Voltar ao topo</a>
+                </div>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    if (window.lucide) window.lucide.createIcons();
+    const yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+    const navToggle = document.getElementById("nav-toggle");
+    const mobileNav = document.getElementById("mobile-nav");
+    if (navToggle && mobileNav) {
+      const setNav = (open) => {
+        mobileNav.classList.toggle("hidden", !open);
+        navToggle.setAttribute("aria-expanded", String(open));
+        navToggle.setAttribute("aria-label", open ? "Fechar navegação" : "Abrir navegação");
+      };
+      navToggle.addEventListener("click", () => setNav(mobileNav.classList.contains("hidden")));
+      mobileNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setNav(false)));
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") setNav(false); });
+    }
+  });
+</script>
+</body>
+</html>
